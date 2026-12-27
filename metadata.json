@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA",
+  "description": "Mobile-first software studio website with working browser PDF and image tools, service accordion, honest reviews, project intake page, and multilingual AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
